@@ -1,1 +1,1 @@
-Welcome to the xeroizer wiki! BY: MOHAMMED ISRAIL
+Welcome to the xeroizer wiki! 
